@@ -2,6 +2,14 @@
 
 Readora is an Expo and React Native mobile client for a personalized digital reading and audiobook platform. It connects to the Readora Spring Boot API and lets users discover books, read PDFs, listen to audiobooks, save progress, manage a personal library, review books, and use a mock Premium subscription.
 
+> **Related Links:** [Case Study](https://kyawkyawhsan.vercel.app/projects/readora) · [Web & Admin Repo](https://github.com/Kyaw-Kyaw-Sann/readora-web) · [Backend Repo](https://github.com/Kyaw-Kyaw-Sann/readora-backend)
+
+## Preview
+
+| Home & Discovery | PDF Reader | Audio Player | Personal Library |
+| --- | --- | --- | --- |
+| ![Readora Mobile Home](https://kyawkyawhsan.vercel.app/images/projects/readora/1.png) | ![Readora PDF Reader](https://kyawkyawhsan.vercel.app/images/projects/readora/6.png) | ![Readora Audio Player](https://kyawkyawhsan.vercel.app/images/projects/readora/7.png) | ![Readora Library](https://kyawkyawhsan.vercel.app/images/projects/readora/8.png) |
+
 ## Current features
 
 - Email/password authentication, verification, and password recovery
@@ -34,17 +42,18 @@ The backend is the authority for authentication, email verification, Premium acc
 
 - Node.js LTS and npm
 - The Expo Go app compatible with Expo SDK 57
-- A running Readora Spring Boot backend
+- A running [Readora Spring Boot backend](https://github.com/Kyaw-Kyaw-Sann/readora-backend)
 - A phone and development computer on the same network when testing on a physical device
 
 Android Studio or Xcode is optional. This project can run in Expo Go and does not require a development build for its current feature set.
 
 ## Setup
 
-1. Open a terminal in the project directory:
+1. Clone the repository and move into the project directory:
 
-   ```powershell
-   cd D:\User\readora
+   ```bash
+   git clone https://github.com/Kyaw-Kyaw-Sann/readora.git
+   cd readora
    ```
 
 2. Install the exact dependency versions from the lock file:
